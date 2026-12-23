@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mukesh Kumar S — Data Science &amp; Web Portfolio</title>
+  <meta name="description" content="Personal portfolio of Mukesh Kumar S (CB.PS.I5DAS23111), 8th Semester Integrated MSc Data Science student at Amrita Vishwa Vidyapeetham, Coimbatore. Showcasing Python for Everybody Specialization (5 verified Coursera courses), Smart Campus Hub, academic projects, expanded skills, and hackathon participation." />
+  <meta name="author" content="Mukesh Kumar S" />
+  <meta name="theme-color" content="#090B0E" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mukesh Kumar S Portfolio" />
+  <meta property="og:title" content="Mukesh Kumar S — Data Science &amp; Web Portfolio" />
+  <meta property="og:description" content="8th Semester Integrated MSc Data Science student at Amrita Vishwa Vidyapeetham. Python for Everybody Specialization (5 verified Coursera certs), Smart Campus Hub &amp; academic projects." />
+  <meta property="og:url" content="https://mukesh1726.github.io/mukesh-portfolio/" />
+  <meta property="og:image" content="https://mukesh1726.github.io/mukesh-portfolio/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mukesh Kumar S — Data Science Student Portfolio preview card" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mukesh Kumar S — Data Science &amp; Web Portfolio" />
+  <meta name="twitter:description" content="Integrated MSc Data Science student at Amrita Vishwa Vidyapeetham showcasing technical skills, projects, certifications, and hackathons." />
+  <meta name="twitter:image" content="https://mukesh1726.github.io/mukesh-portfolio/assets/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+  <!-- Editorial + Precision Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./src/styles/main.css" />
+  <script>
+    // Apply saved theme immediately to prevent flash
+    (function () {
+      try {
+        var t = localStorage.getItem("mk-theme");
+        if (t === "light" || t === "dark") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Mukesh Kumar S Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="10" class="mark-bg" />
+          <path d="M8 27V13L15 22L22 13V27" class="mark-stroke-primary" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M27 13V27M33 13L27 20L33 27" class="mark-stroke-accent" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Mukesh Kumar S</span>
+          <span class="brand-sub mono">CB.PS.I5DAS23111</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#hackathons">Hackathons</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch color theme" title="Toggle dark/light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="mobileMenuBtn" class="icon-btn mobile-only" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#hackathons">Hackathons</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <canvas id="latticeCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="availabilityBadge">Open to Data Science Internships</span>
+          </div>
+
+          <p class="eyebrow mono">INTEGRATED MSC DATA SCIENCE · AMRITA COIMBATORE</p>
+
+          <h1 class="hero-title">
+            Mukesh<br />
+            Kumar <span class="accent-dot">S.</span>
+          </h1>
+
+          <p class="hero-headline" id="heroHeadline">Data Science Student | Aspiring Data Scientist</p>
+
+          <p class="hero-desc">
+            Turning raw datasets into clear structure and meaningful insight through Python, SQL,
+            statistical thinking, and clean web interfaces.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <button type="button" id="downloadResumeBtn" class="btn btn-secondary">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 3v9m0 0l3.5-3.5M10 12L6.5 8.5M4 15.5h12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Download Resume</span>
+            </button>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-social" id="heroSocialLinks"></div>
+        </div>
+
+        <!-- Photo-free Signature Monogram Instrument Panel -->
+        <aside class="hero-monogram-panel reveal" aria-label="Identity Monogram">
+          <div class="panel-topbar">
+            <span class="mono panel-tag">IDENTITY // MK-23111</span>
+            <span class="mono panel-tag muted">NO PHOTO · TYPOGRAPHIC MARK</span>
+          </div>
+
+          <div class="monogram-stage">
+            <svg class="monogram-svg" viewBox="0 0 320 220" fill="none" role="img" aria-label="MK Monogram with abstract data signal lines">
+              <!-- Subtle coordinate axes -->
+              <line x1="20" y1="186" x2="300" y2="186" class="mono-axis" stroke-width="1" />
+              <line x1="28" y1="20" x2="28" y2="196" class="mono-axis" stroke-width="1" />
+              <!-- Background telemetry wave -->
+              <path d="M28 150 C72 135, 92 92, 134 114 C176 136, 198 62, 240 82 C268 95, 282 54, 300 44" class="mono-wave" stroke-width="2" />
+              <circle cx="134" cy="114" r="4" class="mono-node" />
+              <circle cx="240" cy="82" r="4" class="mono-node" />
+              <circle cx="300" cy="44" r="5" class="mono-node-active" />
+              <!-- Geometric MK Mark -->
+              <path d="M62 162V52L116 122L170 52V162" class="mono-letter-main draw-path" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M206 52V162M264 52L206 108L264 162" class="mono-letter-accent draw-path delay" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="telemetry-grid">
+            <div class="telemetry-item">
+              <span class="mono telemetry-k">PROGRAM</span>
+              <span class="telemetry-v">Int. MSc Data Science</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="mono telemetry-k">SEMESTER</span>
+              <span class="telemetry-v" id="semesterMetric">8th Semester</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="mono telemetry-k">CERTIFICATIONS</span>
+              <span class="telemetry-v">5 + Specialization</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="mono telemetry-k">HACKATHONS</span>
+              <span class="telemetry-v">5 Listed Entries</span>
+            </div>
+          </div>
+
+          <div class="signal-bars" aria-hidden="true">
+            <span style="--h: 28%"></span>
+            <span style="--h: 52%"></span>
+            <span style="--h: 38%"></span>
+            <span style="--h: 68%"></span>
+            <span style="--h: 46%"></span>
+            <span class="hi" style="--h: 88%"></span>
+            <span style="--h: 62%"></span>
+            <span class="hi" style="--h: 94%"></span>
+            <span style="--h: 54%"></span>
+            <span style="--h: 72%"></span>
+            <span class="hi" style="--h: 84%"></span>
+            <span style="--h: 48%"></span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container hero-strip mono">
+        <span>01 / PYTHON &amp; SQL</span>
+        <span>02 / DATA ANALYSIS &amp; ML FOUNDATIONS</span>
+        <span>03 / GITHUB PAGES · STATIC BUILD</span>
+        <span>04 / TIRUVANNAMALAI, IN</span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">01 — ABOUT</span>
+          <h2 class="section-title">Grounded in data,<br />focused on real utility.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-text" id="aboutObjective"></p>
+            <p class="body-text">
+              My coursework blends statistical theory, database systems, programming, and introductory
+              machine learning — paired with hands-on academic projects in structured record management
+              and epidemic dataset analysis. I value clarity over hype, reproducible work, and steady
+              improvement through building and hackathons.
+            </p>
+
+            <div class="languages-row">
+              <span class="mono row-label">LANGUAGES</span>
+              <div class="lang-chips" id="languageChips"></div>
+            </div>
+          </div>
+
+          <div class="facts-card reveal">
+            <div class="fact-row">
+              <span class="mono fact-k">Full Name</span>
+              <span class="fact-v">Mukesh Kumar S</span>
+            </div>
+            <div class="fact-row">
+              <span class="mono fact-k">Roll Number</span>
+              <span class="fact-v mono">CB.PS.I5DAS23111</span>
+            </div>
+            <div class="fact-row">
+              <span class="mono fact-k">Institution</span>
+              <span class="fact-v">Amrita Vishwa Vidyapeetham, Coimbatore</span>
+            </div>
+            <div class="fact-row">
+              <span class="mono fact-k">Degree</span>
+              <span class="fact-v">Integrated MSc Data Science</span>
+            </div>
+            <div class="fact-row">
+              <span class="mono fact-k">Semester</span>
+              <span class="fact-v" id="aboutSemester">8th Semester</span>
+            </div>
+            <div class="fact-row">
+              <span class="mono fact-k">Location</span>
+              <span class="fact-v">Tiruvannamalai, Tamil Nadu</span>
+            </div>
+            <div class="fact-row">
+              <span class="mono fact-k">Email</span>
+              <a class="fact-v fact-link" href="mailto:mukesh01726@gmail.com">mukesh01726@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">02 — TECHNICAL SKILLS</span>
+          <h2 class="section-title">Organized by capability,<br />accurately labeled.</h2>
+          <p class="section-sub">
+            Core skills listed directly from my resume alongside relevant academic coursework.
+            Proficiency tags reflect honest hands-on and coursework levels.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="skillFilters" role="tablist" aria-label="Filter skills by category"></div>
+        <div class="skills-grid reveal" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">03 — PROJECTS</span>
+          <h2 class="section-title">Academic builds with<br />structured outcomes.</h2>
+          <p class="section-sub">
+            Click any project to inspect the problem framing, core workflow, and conceptual architecture.
+            Repository and live demo slots are editable in <code>src/data/profile.js</code>.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">04 — CERTIFICATIONS</span>
+          <h2 class="section-title">Verified Coursera Python<br />for Everybody credentials.</h2>
+          <p class="section-sub">
+            Completed all five courses and the University of Michigan specialization on Coursera.
+            Every title and button links straight to its official Coursera verification record.
+          </p>
+        </div>
+
+        <div id="specSpotlight" class="spec-spotlight reveal"></div>
+        <div class="certs-grid" id="certsGrid"></div>
+
+        <!-- Distinct, clearly separated Roadmap Section -->
+        <div class="rec-section reveal" id="recommendedCerts">
+          <div class="rec-head">
+            <div>
+              <span class="mono rec-eyebrow">ROADMAP · NOT YET EARNED</span>
+              <h3 class="rec-title">Recommended Certifications</h3>
+              <p class="rec-sub">
+                High-value industry certifications I plan to pursue next to strengthen analytics, cloud,
+                and data engineering depth. <strong>These are recommendations only, not completed credentials.</strong>
+              </p>
+            </div>
+          </div>
+          <div class="rec-grid" id="recCertsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hackathons Section -->
+    <section id="hackathons" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">05 — HACKATHONS &amp; ACTIVITIES</span>
+          <h2 class="section-title">Rapid building under<br />real-time constraints.</h2>
+          <p class="section-sub">
+            Participation entries across departmental, fest, and external hackathon events. Represented
+            accurately as participation without unverified awards or rankings.
+          </p>
+        </div>
+
+        <ol class="timeline" id="hackathonsTimeline"></ol>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">06 — EDUCATION</span>
+          <h2 class="section-title">Academic foundation.</h2>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-main">
+            <div class="edu-badge mono" id="eduSemesterBadge">8th Semester</div>
+            <h3 class="edu-degree" id="eduDegree">Integrated MSc Data Science</h3>
+            <p class="edu-inst" id="eduInst">Amrita Vishwa Vidyapeetham · Coimbatore, Tamil Nadu</p>
+            <p class="body-text">
+              Strong academic foundation across machine learning, probability and statistics, database
+              management systems, operating systems, and data structures, supported by technical coursework
+              and project-based learning.
+            </p>
+          </div>
+          <div class="edu-coursework">
+            <span class="mono row-label">KEY COURSEWORK</span>
+            <div class="chip-wrap" id="courseworkChips"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index mono">07 — CONTACT</span>
+          <h2 class="section-title">Let’s build something<br />measurable together.</h2>
+          <p class="section-sub">
+            Reach out directly for Data Science internships, collaborative projects, or technical conversations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <span class="mono contact-k">EMAIL</span>
+              <div class="contact-val-row">
+                <a href="mailto:mukesh01726@gmail.com" class="contact-val">mukesh01726@gmail.com</a>
+                <button type="button" class="copy-btn mono" data-copy="mukesh01726@gmail.com">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="mono contact-k">PHONE</span>
+              <div class="contact-val-row">
+                <a href="tel:+917010158625" class="contact-val">+91 7010158625</a>
+                <button type="button" class="copy-btn mono" data-copy="+91 7010158625">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="mono contact-k">LOCATION</span>
+              <p class="contact-val">Tiruvannamalai, Tamil Nadu, India</p>
+            </div>
+
+            <div class="contact-social" id="contactSocialLinks"></div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-head">
+              <h3 class="form-title">Compose an email draft</h3>
+              <span class="demo-tag mono">CLIENT-SIDE · MAILTO</span>
+            </div>
+            <p class="form-disclaimer">
+              This static site has no backend mail server. Submitting validates your message and opens your
+              default email client pre-addressed to <strong>mukesh01726@gmail.com</strong>.
+            </p>
+
+            <div class="field-group">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" required placeholder="e.g. Recruiter or collaborator" autocomplete="name" />
+            </div>
+
+            <div class="field-group">
+              <label for="senderEmail">Your Email</label>
+              <input id="senderEmail" name="email" type="email" required placeholder="you@organization.com" autocomplete="email" />
+            </div>
+
+            <div class="field-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" required placeholder="Internship opportunity, project collaboration, or question..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Open Draft in Email App</span>
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-name">Mukesh Kumar S</span>
+        <span class="mono footer-meta">CB.PS.I5DAS23111 · Integrated MSc Data Science · Static Portfolio</span>
+      </div>
+      <div class="footer-right mono">
+        <span>Hosted on GitHub Pages</span>
+        <span>·</span>
+        <span>&copy; <span id="yearSpan"></span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"></path>
+    </svg>
+  </button>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close modal">&times;</button>
+      <div id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Resume Privacy / Download Modal -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal-panel modal-compact">
+      <button type="button" class="modal-close" id="closeResumeModal" aria-label="Close modal">&times;</button>
+      <span class="mono section-index">RESUME ACCESS</span>
+      <h3 id="resumeModalTitle" class="modal-title">Approve Public Resume PDF</h3>
+      <p class="body-text">
+        To protect your personal PDF from being publicly distributed without explicit approval, the direct
+        download link starts unconfigured. You can either print a clean summary sheet right now, or drop
+        your approved PDF into <code>public/resume/Mukesh-Kumar-S-Resume.pdf</code> and set
+        <code>PROFILE.resume.publicPdfUrl</code> inside <code>src/data/profile.js</code>.
+      </p>
+      <div class="modal-actions">
+        <button type="button" id="printSummaryBtn" class="btn btn-primary">Print / Save Summary as PDF</button>
+        <button type="button" id="dismissResumeModal" class="btn btn-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./src/scripts/main.js"></script>
+</body>
+</html>
